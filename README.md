@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi there 👋 I'm Anu
 
-<!--
-**Anu049/Anu049** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔭 About Me
+I’m Anu, a passionate developer who loves building [your main interest or focus — e.g., "web applications", "mobile apps", "data-driven systems"].  
+Currently working on **[mention a project or tech you’re using]**.
 
-Here are some ideas to get you started:
+## 🌱 I’m currently learning
+- Language - “React.js” , "Java", "HTML", "CSS", "JavaScript"
+- Tool — “Eclips”, “VS Code”
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👯 I’m looking to collaborate on
+- Projects involving **[area]** (e.g., “open source UI libraries”, “machine-learning pipelines”, “API integrations”)  
+- Helping out with **[type of contribution]** (e.g., “documentation improvements”, “bug fixes”, “design systems”)
+
+## 💬 Ask me about
+- frontend development
+- Backend development 
+
+
+## 📫 How to reach me
+- LinkedIn: https://www.linkedin.com/in/anusha-p-c-97a207377/  
+- Email: anuchannalli521@gmail.com
+
+## ⚡ Fun fact
+I love "Video editing", "coding" .
+
+## 📊 GitHub Stats
+### Most Used Languages  
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Anu049&layout=compact&theme=dark)](https://github.com/Anu049)
+
+### GitHub Stats Card  
+[![Anu049’s GitHub stats](https://github-readme-stats.vercel.app/api?username=Anu049&theme=dark&show_icons=true)](https://github.com/Anu049)
+
+---
+
+*⭐ Thank you for visiting my profile!*  
+
