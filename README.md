@@ -1,37 +1,96 @@
-# Hi there 👋 I'm Anu
 
-## 🔭 About Me
-I’m Anu, a passionate developer who loves building [your main interest or focus — e.g., "web applications", "mobile apps", "data-driven systems"].  
-Currently working on **[mention a project or tech you’re using]**.
+<div align="center">
 
-## 🌱 I’m currently learning
-- Language - “React.js” , "Java", "HTML", "CSS", "JavaScript"
-- Tool — “Eclips”, “VS Code”
+# Hi there, I'm Anusha P C 👋
 
-## 👯 I’m looking to collaborate on
-- Projects involving **[area]** (e.g., “open source UI libraries”, “machine-learning pipelines”, “API integrations”)  
-- Helping out with **[type of contribution]** (e.g., “documentation improvements”, “bug fixes”, “design systems”)
+### Software Engineer · Python Developer · Full Stack Developer
 
-## 💬 Ask me about
-- frontend development
-- Backend development 
+📧 [anuchannalli521@gmail.com](mailto:anuchannalli521@gmail.com) &nbsp;|&nbsp;
+💼 [LinkedIn](https://linkedin.com/in/anusha-p-c-97a207377) &nbsp;|&nbsp;
+🐙 [GitHub](https://github.com/Anu049) &nbsp;|&nbsp;
+📞 6363196541
 
-
-## 📫 How to reach me
-- LinkedIn: https://www.linkedin.com/in/anusha-p-c-97a207377/  
-- Email: anuchannalli521@gmail.com
-
-## ⚡ Fun fact
-I love "Video editing", "coding" .
-
-## 📊 GitHub Stats
-### Most Used Languages  
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Anu049&layout=compact&theme=dark)](https://github.com/Anu049)
-
-### GitHub Stats Card  
-[![Anu049’s GitHub stats](https://github-readme-stats.vercel.app/api?username=Anu049&theme=dark&show_icons=true)](https://github.com/Anu049)
+</div>
 
 ---
 
-*⭐ Thank you for visiting my profile!*  
+## 👩‍💻 About Me
+
+BCA graduate passionate about building intelligent, scalable web applications. I enjoy working across the stack — from designing clean UIs to developing AI-powered backends. Currently exploring the intersection of **Machine Learning** and **Web Development**.
+
+- 🎓 BCA from **Bapuji Institute of Hi-Tech Education**, Davangere — CGPA: **8.45**
+- 🤖 Built an AI-based **Fabric Stain Detection** system using YOLO with 85% accuracy
+- 🌐 Experienced in developing responsive **web applications** end-to-end
+- 📜 IBM SkillsBuild certified in **Artificial Intelligence Fundamentals**
+- 💡 Always learning, always building
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+`Python` `JavaScript` `Java (Basic)` `SQL`
+
+**Frontend**
+`HTML5` `CSS3` `React (Basic)`
+
+**Database**
+`MySQL`
+
+**Tools**
+`Git` `GitHub` `VS Code` `Eclipse`
+
+**Core CS**
+`OOP` `Data Structures & Algorithms` `DBMS`
+
+---
+
+## 🚀 Projects
+
+### 🧵 Fabric Stain Detection Using YOLO
+> AI-powered real-time stain detection system for fabric quality control
+
+- Built using **Python** and **YOLOv8** object detection model
+- Integrated live **webcam feed** via **Tkinter GUI** for real-time detection
+- Achieved **85% detection accuracy** in testing
+- Practical application for textile/manufacturing quality assurance
+
+---
+
+### 🌐 Personal Portfolio Website
+> Responsive portfolio showcasing skills, projects, and certifications
+
+- Developed with **HTML5, CSS3, and JavaScript**
+- Fully **responsive** design across all devices
+- Highlights projects, technical skills, certifications, and contact info
+
+---
+
+## 🏆 Achievements & Certifications
+
+- 🎖️ **IBM SkillsBuild** — Artificial Intelligence Fundamentals
+- 🎖️ **IBM SkillsBuild** — Customer Engagement
+- 🎖️ **IBM SkillsBuild** — Communication & Personality Dynamics
+- 📊 Maintained **CGPA above 8.0** throughout academics
+- 🎤 Presented seminar on **AI and Personalized Communication**
+
+---
+
+## 📚 Education
+
+| Degree | Institution | Year | Score |
+|--------|------------|------|-------|
+| BCA | Bapuji Institute of Hi-Tech Education, Davangere | 2025 | CGPA: 8.45 |
+| PUC Commerce | K.H. Patil PU College | 2022 | 87.16% |
+| SSLC | CES Girls High School | 2020 | 80.48% |
+
+---
+
+<div align="center">
+
+*"Build things that matter. Learn something new every day."*
+
+⭐ **Feel free to explore my repositories and drop a star if you find something useful!**
+
+</div>  
 
